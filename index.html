@@ -3,34 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Acctual — Small business invoices that get paid faster</title>
+  <title>LeftClick AI — AI Growth Systems by Nick Saraev</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body { background-color: #f7fafc; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, sans-serif; }
-
-    /* Decorative object styles */
-    .hero-decor-left {
-      position: absolute;
-      left: -20px;
-      top: 60px;
-      width: 220px;
-      opacity: 0.9;
-    }
-    .hero-decor-right {
-      position: absolute;
-      right: -10px;
-      top: 20px;
-      width: 160px;
-      opacity: 0.85;
-    }
-    .hero-decor-right-bottom {
-      position: absolute;
-      right: -20px;
-      top: 200px;
-      width: 140px;
-      opacity: 0.85;
-    }
-
     .card-shadow {
       box-shadow: 0 2px 12px rgba(0,0,0,0.06), 0 1px 4px rgba(0,0,0,0.04);
     }
@@ -41,98 +17,101 @@
 </head>
 <body class="text-gray-900 overflow-x-hidden">
 
+  <!-- ===== NAV ===== -->
+  <nav class="bg-[#f7fafc] border-b border-gray-100 px-4 py-4 sticky top-0 z-50 backdrop-blur-sm">
+    <div class="max-w-5xl mx-auto flex items-center justify-between">
+      <div class="font-extrabold text-lg text-[#0a0a0a] tracking-tight">LeftClick<span class="text-[#0098f2]">.</span>ai</div>
+      <div class="hidden md:flex items-center gap-8 text-sm text-gray-500">
+        <a href="#" class="hover:text-gray-900 transition">Services</a>
+        <a href="#" class="hover:text-gray-900 transition">About</a>
+        <a href="#" class="hover:text-gray-900 transition">Case Studies</a>
+        <a href="#" class="hover:text-gray-900 transition">Maker School</a>
+        <a href="#" class="hover:text-gray-900 transition">Free Courses</a>
+      </div>
+      <button class="bg-[#0a0a0a] text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-gray-800 transition">
+        Let's talk
+      </button>
+    </div>
+  </nav>
+
   <!-- ===== HERO ===== -->
-  <section class="relative bg-[#f7fafc] pt-16 pb-0">
-    <!-- LEFT decorative: keyboard shape -->
-    <div class="absolute left-0 top-8 pointer-events-none hidden lg:block" style="width:200px;">
-      <svg width="200" height="130" viewBox="0 0 200 130" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="0" y="20" width="185" height="100" rx="10" fill="#e8e8e8" opacity="0.9"/>
-        <rect x="8" y="30" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="34" y="30" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="60" y="30" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="86" y="30" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="112" y="30" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="138" y="30" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="8" y="50" width="26" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="38" y="50" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="64" y="50" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="90" y="50" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="116" y="50" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="142" y="50" width="28" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="8" y="70" width="34" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="46" y="70" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="72" y="70" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="98" y="70" width="22" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="124" y="70" width="38" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="8" y="90" width="26" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="46" y="90" width="90" height="14" rx="3" fill="#d0d0d0"/>
-        <rect x="146" y="90" width="26" height="14" rx="3" fill="#d0d0d0"/>
-        <!-- cable -->
-        <path d="M185 80 Q200 60 200 0" stroke="#ccc" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <section class="relative bg-[#f7fafc] pt-20 pb-0">
+    <!-- Left decorative: abstract nodes -->
+    <div class="absolute left-0 top-8 pointer-events-none hidden lg:block" style="width:200px; opacity:0.6;">
+      <svg width="200" height="160" viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="30" cy="40" r="8" fill="#0098f2" fill-opacity="0.2"/>
+        <circle cx="80" cy="20" r="5" fill="#6c56fc" fill-opacity="0.25"/>
+        <circle cx="140" cy="55" r="6" fill="#0098f2" fill-opacity="0.15"/>
+        <circle cx="55" cy="90" r="10" fill="#6c56fc" fill-opacity="0.18"/>
+        <circle cx="110" cy="110" r="5" fill="#0098f2" fill-opacity="0.2"/>
+        <circle cx="170" cy="85" r="7" fill="#c200a0" fill-opacity="0.15"/>
+        <line x1="30" y1="40" x2="80" y2="20" stroke="#0098f2" stroke-width="1" stroke-opacity="0.2"/>
+        <line x1="80" y1="20" x2="140" y2="55" stroke="#6c56fc" stroke-width="1" stroke-opacity="0.2"/>
+        <line x1="30" y1="40" x2="55" y2="90" stroke="#0098f2" stroke-width="1" stroke-opacity="0.2"/>
+        <line x1="55" y1="90" x2="110" y2="110" stroke="#6c56fc" stroke-width="1" stroke-opacity="0.2"/>
+        <line x1="140" y1="55" x2="170" y2="85" stroke="#c200a0" stroke-width="1" stroke-opacity="0.2"/>
+        <line x1="110" y1="110" x2="170" y2="85" stroke="#0098f2" stroke-width="1" stroke-opacity="0.15"/>
       </svg>
     </div>
-    <!-- RIGHT decorative: binder clip -->
-    <div class="absolute right-8 top-6 pointer-events-none hidden lg:block" style="width:50px; transform: rotate(15deg);">
-      <svg width="50" height="80" viewBox="0 0 50 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="10" y="20" width="30" height="50" rx="4" fill="#b0b0b0"/>
-        <rect x="14" y="24" width="22" height="42" rx="2" fill="#c8c8c8"/>
-        <path d="M18 20 Q25 2 32 20" stroke="#a0a0a0" stroke-width="5" fill="none" stroke-linecap="round"/>
-        <path d="M20 20 Q25 6 30 20" stroke="#c0c0c0" stroke-width="2" fill="none" stroke-linecap="round"/>
-      </svg>
-    </div>
-    <!-- RIGHT decorative: tape/scissors shape -->
-    <div class="absolute right-0 top-44 pointer-events-none hidden lg:block" style="width:130px;">
-      <svg width="130" height="80" viewBox="0 0 130 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="0" y="10" width="115" height="55" rx="8" fill="#d4b896" opacity="0.85"/>
-        <rect x="0" y="22" width="115" height="10" fill="#c8a880" opacity="0.7"/>
-        <rect x="0" y="38" width="115" height="10" fill="#c8a880" opacity="0.7"/>
-        <!-- scissors hint -->
-        <circle cx="118" cy="20" r="8" fill="#888" opacity="0.5"/>
-        <circle cx="118" cy="38" r="8" fill="#888" opacity="0.5"/>
-        <line x1="110" y1="28" x2="128" y2="28" stroke="#666" stroke-width="2" opacity="0.6"/>
+    <!-- Right decorative: nodes mirror -->
+    <div class="absolute right-0 top-10 pointer-events-none hidden lg:block" style="width:180px; opacity:0.55;">
+      <svg width="180" height="160" viewBox="0 0 180 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="150" cy="35" r="8" fill="#6c56fc" fill-opacity="0.2"/>
+        <circle cx="100" cy="15" r="5" fill="#0098f2" fill-opacity="0.25"/>
+        <circle cx="50" cy="50" r="6" fill="#c200a0" fill-opacity="0.18"/>
+        <circle cx="130" cy="85" r="10" fill="#0098f2" fill-opacity="0.18"/>
+        <circle cx="70" cy="105" r="5" fill="#6c56fc" fill-opacity="0.2"/>
+        <line x1="150" y1="35" x2="100" y2="15" stroke="#6c56fc" stroke-width="1" stroke-opacity="0.2"/>
+        <line x1="100" y1="15" x2="50" y2="50" stroke="#0098f2" stroke-width="1" stroke-opacity="0.2"/>
+        <line x1="150" y1="35" x2="130" y2="85" stroke="#c200a0" stroke-width="1" stroke-opacity="0.2"/>
+        <line x1="50" y1="50" x2="70" y2="105" stroke="#6c56fc" stroke-width="1" stroke-opacity="0.2"/>
+        <line x1="130" y1="85" x2="70" y2="105" stroke="#0098f2" stroke-width="1" stroke-opacity="0.15"/>
       </svg>
     </div>
 
     <div class="max-w-3xl mx-auto text-center px-4 relative z-10">
-      <!-- Small badge -->
+      <!-- Badge -->
       <div class="inline-flex items-center gap-1.5 bg-white border border-gray-200 rounded-full px-3 py-1.5 text-xs text-[#0098f2] mb-6 shadow-sm font-medium">
         <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><circle cx="6" cy="6" r="6" fill="#0098f2" fill-opacity="0.15"/><circle cx="6" cy="6" r="3" fill="#0098f2"/></svg>
-        acctual.com/invoice/marble-studio
+        $10M+ revenue generated for clients
       </div>
 
       <!-- Headline -->
       <h1 class="text-4xl md:text-5xl font-extrabold text-[#0a0a0a] leading-[1.12] mb-5 tracking-tight">
-        Small business invoices<br />that get paid faster
+        AI growth systems<br />for B2B companies
       </h1>
 
       <!-- Subtext -->
       <p class="text-base text-gray-500 max-w-sm mx-auto mb-7 leading-relaxed">
-        You get paid 3x faster with invoices that look professional, accept any payment method, and hit your bank the same day.
+        The definitive AI growth partner for fast-moving B2B companies. We build the systems. You capture the market.
       </p>
 
-      <!-- CTA -->
-      <button class="bg-[#0a0a0a] text-white text-sm font-semibold px-6 py-3 rounded-full hover:bg-gray-800 transition mb-6">
-        Send my first invoice
-      </button>
+      <!-- CTAs -->
+      <div class="flex items-center justify-center gap-4 mb-8">
+        <button class="bg-[#0a0a0a] text-white text-sm font-semibold px-6 py-3 rounded-full hover:bg-gray-800 transition">
+          Book a growth call
+        </button>
+        <a href="#" class="text-sm text-gray-500 hover:text-gray-800 transition">See our work →</a>
+      </div>
 
-      <!-- Trust badges -->
-      <div class="flex items-center justify-center gap-3 text-xs text-gray-500 flex-wrap mb-10">
+      <!-- Stat pills -->
+      <div class="flex items-center justify-center gap-3 text-xs text-gray-500 flex-wrap mb-12">
         <span class="flex items-center gap-1.5 bg-white border border-gray-200 rounded-full px-3 py-1.5 shadow-sm">
-          <span class="w-4 h-4 rounded-sm bg-green-100 flex items-center justify-center text-[8px] text-green-700 font-bold">C</span>
-          Carta <strong class="text-gray-800">$17,450</strong>
+          <strong class="text-gray-800">$10M+</strong> revenue generated
         </span>
         <span class="flex items-center gap-1.5 bg-white border border-gray-200 rounded-full px-3 py-1.5 shadow-sm">
-          <span class="w-4 h-4 rounded-sm bg-blue-100 flex items-center justify-center text-[8px] text-blue-700 font-bold">S</span>
-          Stripe account
+          <strong class="text-gray-800">20+</strong> industries served
         </span>
         <span class="flex items-center gap-1.5 bg-white border border-gray-200 rounded-full px-3 py-1.5 shadow-sm">
-          <span class="w-4 h-4 rounded-sm bg-green-100 flex items-center justify-center text-[8px] text-green-700 font-bold">Q</span>
-          QuickBooks <strong class="text-gray-800">$5</strong>
+          <strong class="text-gray-800">7 years</strong> in production AI
+        </span>
+        <span class="flex items-center gap-1.5 bg-white border border-gray-200 rounded-full px-3 py-1.5 shadow-sm">
+          <strong class="text-gray-800">1M+</strong> followers worldwide
         </span>
       </div>
 
-      <!-- App mockup -->
-      <div class="relative mx-auto" style="max-width: 560px;">
+      <!-- Dashboard mockup -->
+      <div class="relative mx-auto" style="max-width: 580px;">
         <div class="bg-white rounded-2xl shadow-2xl border border-gray-100 overflow-hidden">
           <!-- Browser chrome -->
           <div class="bg-[#f5f5f5] border-b border-gray-200 px-4 py-2.5 flex items-center gap-2">
@@ -140,68 +119,68 @@
             <div class="w-2.5 h-2.5 rounded-full bg-yellow-400"></div>
             <div class="w-2.5 h-2.5 rounded-full bg-green-400"></div>
             <div class="flex-1 bg-white border border-gray-200 rounded-full h-5 ml-3 flex items-center px-2">
-              <span class="text-[9px] text-gray-400">app.acctual.com</span>
+              <span class="text-[9px] text-gray-400">leftclick.ai/dashboard</span>
             </div>
           </div>
-          <!-- App content -->
+          <!-- Dashboard content -->
           <div class="p-5 bg-[#f8f9fb]">
-            <div class="flex gap-3">
-              <!-- Invoice card 1 -->
+            <div class="flex gap-3 mb-3">
+              <!-- Lead gen card -->
               <div class="flex-1 bg-white rounded-xl p-4 card-shadow border border-gray-100">
                 <div class="flex items-start justify-between mb-3">
-                  <div class="w-8 h-8 rounded-full bg-[#e8f5fe] flex items-center justify-center text-sm font-bold text-[#0098f2]">M</div>
-                  <span class="text-[9px] text-green-600 bg-green-50 px-1.5 py-0.5 rounded-full font-medium">Paid</span>
+                  <div class="w-8 h-8 rounded-full bg-[#daeeff] flex items-center justify-center text-sm">🤖</div>
+                  <span class="text-[9px] text-green-600 bg-green-50 px-1.5 py-0.5 rounded-full font-medium">Active</span>
                 </div>
-                <div class="font-semibold text-xs text-gray-900 mb-0.5">Marble Studio</div>
-                <div class="text-[10px] text-gray-400 mb-3">Interior Design</div>
+                <div class="font-semibold text-xs text-gray-900 mb-0.5">Lead Gen System</div>
+                <div class="text-[10px] text-gray-400 mb-3">AI-powered outreach</div>
                 <div class="space-y-1.5">
                   <div class="flex justify-between text-[9px] text-gray-400">
-                    <span>Logo design</span><span>$1,200</span>
+                    <span>Leads identified</span><span>1,247</span>
                   </div>
                   <div class="flex justify-between text-[9px] text-gray-400">
-                    <span>Brand kit</span><span>$2,000</span>
+                    <span>Emails sent</span><span>892</span>
                   </div>
                   <div class="border-t border-gray-100 pt-1 mt-1 flex justify-between text-[9px] font-semibold text-gray-900">
-                    <span>Total</span><span>$3,200</span>
+                    <span>Meetings booked</span><span>43</span>
                   </div>
                 </div>
-                <div class="mt-3 h-6 bg-[#0a0a0a] rounded-full text-white text-[8px] flex items-center justify-center font-semibold">Pay invoice</div>
+                <div class="mt-3 h-6 bg-[#0098f2] rounded-full text-white text-[8px] flex items-center justify-center font-semibold">View pipeline</div>
               </div>
-              <!-- Invoice card 2 -->
+              <!-- Deal closer card -->
               <div class="flex-1 bg-white rounded-xl p-4 card-shadow border border-gray-100">
                 <div class="flex items-start justify-between mb-3">
-                  <div class="w-8 h-8 rounded-full bg-[#eeebff] flex items-center justify-center text-sm font-bold text-[#6c56fc]">C</div>
-                  <span class="text-[9px] text-yellow-600 bg-yellow-50 px-1.5 py-0.5 rounded-full font-medium">Pending</span>
+                  <div class="w-8 h-8 rounded-full bg-[#ebe8ff] flex items-center justify-center text-sm">⚡</div>
+                  <span class="text-[9px] text-blue-600 bg-blue-50 px-1.5 py-0.5 rounded-full font-medium">Running</span>
                 </div>
-                <div class="font-semibold text-xs text-gray-900 mb-0.5">Charm AI</div>
-                <div class="text-[10px] text-gray-400 mb-3">Software Dev</div>
+                <div class="font-semibold text-xs text-gray-900 mb-0.5">Deal Closer</div>
+                <div class="text-[10px] text-gray-400 mb-3">Automated follow-up</div>
                 <div class="space-y-1.5">
                   <div class="flex justify-between text-[9px] text-gray-400">
-                    <span>Consulting</span><span>$5,000</span>
+                    <span>Open deals</span><span>$284K</span>
                   </div>
                   <div class="flex justify-between text-[9px] text-gray-400">
-                    <span>Integration</span><span>$3,500</span>
+                    <span>Close rate</span><span>34%</span>
                   </div>
                   <div class="border-t border-gray-100 pt-1 mt-1 flex justify-between text-[9px] font-semibold text-gray-900">
-                    <span>Total</span><span>$8,500</span>
+                    <span>Won this mo.</span><span>$96K</span>
                   </div>
                 </div>
-                <div class="mt-3 h-6 bg-[#6c56fc] rounded-full text-white text-[8px] flex items-center justify-center font-semibold">Pay invoice</div>
+                <div class="mt-3 h-6 bg-[#6c56fc] rounded-full text-white text-[8px] flex items-center justify-center font-semibold">View deals</div>
               </div>
             </div>
             <!-- Bottom metrics -->
-            <div class="mt-3 bg-white rounded-xl p-3 flex justify-between items-center card-shadow border border-gray-100">
+            <div class="bg-white rounded-xl p-3 flex justify-between items-center card-shadow border border-gray-100">
               <div>
-                <div class="text-[9px] text-gray-400">Paid this month</div>
-                <div class="text-sm font-bold text-gray-900">$11,700</div>
+                <div class="text-[9px] text-gray-400">Revenue generated</div>
+                <div class="text-sm font-bold text-gray-900">$10M+</div>
+              </div>
+              <div class="text-center">
+                <div class="text-[9px] text-gray-400">Industries served</div>
+                <div class="text-sm font-bold text-[#0098f2]">20+</div>
               </div>
               <div class="text-right">
-                <div class="text-[9px] text-gray-400">Pending</div>
-                <div class="text-sm font-bold text-yellow-600">$8,500</div>
-              </div>
-              <div class="text-right">
-                <div class="text-[9px] text-gray-400">Overdue</div>
-                <div class="text-sm font-bold text-red-500">$0</div>
+                <div class="text-[9px] text-gray-400">Platform followers</div>
+                <div class="text-sm font-bold text-[#6c56fc]">1M+</div>
               </div>
             </div>
           </div>
@@ -210,16 +189,18 @@
     </div>
   </section>
 
-  <!-- ===== LOGO BAR ===== -->
+  <!-- ===== CLIENT LOGO BAR ===== -->
   <section class="bg-[#f7fafc] pt-14 pb-10">
-    <p class="text-center text-[11px] text-gray-400 mb-7 uppercase tracking-widest">Trusted by 5,000+ businesses &amp; freelancers</p>
+    <p class="text-center text-[11px] text-gray-400 mb-7 uppercase tracking-widest">Trusted by world-class companies</p>
     <div class="flex items-center justify-center gap-10 flex-wrap px-4 grayscale opacity-40">
-      <span class="text-base font-bold text-gray-700 tracking-tight">ZIRTUAL</span>
-      <span class="text-base font-bold text-gray-700 tracking-tight uppercase text-sm">LA LUCHITA</span>
-      <span class="text-base font-semibold text-gray-700">superteam</span>
-      <span class="text-base font-bold text-gray-700 italic">Airfoil</span>
-      <span class="text-base font-semibold text-gray-700">Toplyne</span>
-      <span class="text-base font-semibold text-gray-700">Kota</span>
+      <span class="text-sm font-extrabold text-gray-700 tracking-tight">ANTHROPIC</span>
+      <span class="text-sm font-bold text-gray-700">MrBeast</span>
+      <span class="text-sm font-semibold text-gray-700">Notion</span>
+      <span class="text-sm font-bold text-gray-700">Wix</span>
+      <span class="text-sm font-semibold text-gray-700">HeyGen</span>
+      <span class="text-sm font-semibold text-gray-700">VEED</span>
+      <span class="text-sm font-semibold text-gray-700">Lightricks</span>
+      <span class="text-sm font-semibold text-gray-700">Durable</span>
     </div>
   </section>
 
@@ -228,50 +209,52 @@
     <div class="max-w-xl mx-auto text-center">
       <div class="text-[#f5a623] text-xl mb-6 tracking-wider">★★★★★</div>
       <blockquote class="text-2xl md:text-[28px] font-semibold text-[#0a0a0a] leading-snug mb-6">
-        "Acctual makes invoicing so easy. One click and 30 minutes later we get paid!"
+        "LeftClick built us a system that does the work of a 10-person team. We went from stressed to scaling in 60 days."
       </blockquote>
-      <p class="text-sm font-semibold text-gray-900">Marival Rojas</p>
-      <p class="text-xs text-gray-400">founder, Social Media</p>
+      <p class="text-sm font-semibold text-gray-900">1SecondCopy</p>
+      <p class="text-xs text-gray-400">AI-powered content agency, $90K/mo with 2 operators</p>
     </div>
   </section>
 
-  <!-- ===== FEATURE GRID — "Works harder for your business" ===== -->
+  <!-- ===== SERVICES ===== -->
   <section class="bg-[#f7fafc] py-16 px-4">
     <div class="max-w-4xl mx-auto">
       <div class="text-center mb-10">
-        <div class="text-[11px] text-gray-400 uppercase tracking-widest mb-2">Built for</div>
-        <h2 class="text-3xl font-bold text-[#0a0a0a]">We designed an invoice that<br />works harder for your business</h2>
+        <div class="text-[11px] text-gray-400 uppercase tracking-widest mb-2">What we build</div>
+        <h2 class="text-3xl font-bold text-[#0a0a0a]">AI systems that generate revenue<br />while you sleep</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-5">
+        <div class="rounded-2xl p-8 flex flex-col min-h-[180px]" style="background: #daeeff;">
+          <div class="text-3xl mb-3">🎯</div>
+          <h3 class="text-sm font-bold text-[#0066b0] mb-2">AI Lead Generation</h3>
+          <p class="text-xs text-[#004880] leading-relaxed">Automated systems that find, qualify, and engage your ideal prospects at scale — around the clock.</p>
+        </div>
+        <div class="rounded-2xl p-8 flex flex-col min-h-[180px]" style="background: #ebe8ff;">
+          <div class="text-3xl mb-3">⚡</div>
+          <h3 class="text-sm font-bold text-[#4a36cc] mb-2">Deal Closing Automation</h3>
+          <p class="text-xs text-[#322090] leading-relaxed">Intelligent follow-up sequences that turn prospects into paying clients — automatically and predictably.</p>
+        </div>
+        <div class="rounded-2xl p-8 flex flex-col min-h-[180px]" style="background: #fce4fb;">
+          <div class="text-3xl mb-3">🔧</div>
+          <h3 class="text-sm font-bold text-[#880070] mb-2">Operations Scaling</h3>
+          <p class="text-xs text-[#600050] leading-relaxed">Custom AI workflows that eliminate bottlenecks and let your team do significantly more with less.</p>
+        </div>
       </div>
       <div class="grid grid-cols-2 md:grid-cols-3 gap-3">
         <div class="bg-white rounded-2xl p-5 border border-gray-100 card-shadow">
-          <div class="text-base mb-2">🎨</div>
-          <h3 class="font-semibold text-sm text-gray-900 mb-1.5">Freelancers</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">Accept multiple payment methods and get paid from any client anywhere in the world.</p>
+          <div class="text-base mb-2">🤖</div>
+          <h3 class="font-semibold text-sm text-gray-900 mb-1.5">Custom AI Systems</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">Bespoke AI infrastructure built for your specific business model and industry vertical.</p>
         </div>
         <div class="bg-white rounded-2xl p-5 border border-gray-100 card-shadow">
-          <div class="text-base mb-2">🏢</div>
-          <h3 class="font-semibold text-sm text-gray-900 mb-1.5">Agencies</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">Manage invoices across multiple clients and scale your team without adding admin overhead.</p>
+          <div class="text-base mb-2">📊</div>
+          <h3 class="font-semibold text-sm text-gray-900 mb-1.5">Fixed-Price Projects</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">Clear scope, clear timeline, clear pricing. Projects typically range $10K–$50K. No hourly surprises.</p>
         </div>
         <div class="bg-white rounded-2xl p-5 border border-gray-100 card-shadow">
-          <div class="text-base mb-2">💼</div>
-          <h3 class="font-semibold text-sm text-gray-900 mb-1.5">Consultants</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">Invoice your clients in minutes and get paid to your bank account or digital wallet.</p>
-        </div>
-        <div class="bg-white rounded-2xl p-5 border border-gray-100 card-shadow">
-          <div class="text-base mb-2">🔧</div>
-          <h3 class="font-semibold text-sm text-gray-900 mb-1.5">Contractors</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">Get paid on time and reduce disputes with professionally branded invoices and receipts.</p>
-        </div>
-        <div class="bg-white rounded-2xl p-5 border border-gray-100 card-shadow">
-          <div class="text-base mb-2">🛍️</div>
-          <h3 class="font-semibold text-sm text-gray-900 mb-1.5">eCommerce</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">Collect customer payments and international transfers through a single low-cost platform.</p>
-        </div>
-        <div class="bg-white rounded-2xl p-5 border border-gray-100 card-shadow">
-          <div class="text-base mb-2">🌍</div>
-          <h3 class="font-semibold text-sm text-gray-900 mb-1.5">Cross border</h3>
-          <p class="text-xs text-gray-400 leading-relaxed">Receive and send global payments at the mid-market rate with low fees and fast settlement.</p>
+          <div class="text-base mb-2">🔄</div>
+          <h3 class="font-semibold text-sm text-gray-900 mb-1.5">Ongoing Management</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">Optional retainer to keep your systems optimized and evolving as your business grows.</p>
         </div>
       </div>
     </div>
@@ -280,215 +263,320 @@
   <!-- ===== PROBLEM SECTION ===== -->
   <section class="bg-[#f7fafc] py-16 px-4">
     <div class="max-w-4xl mx-auto">
-      <h2 class="text-2xl md:text-[30px] font-bold text-[#0a0a0a] mb-10 leading-snug">Accounting platforms are a slow,<br />expensive way to invoice clients</h2>
+      <h2 class="text-2xl md:text-[30px] font-bold text-[#0a0a0a] mb-10 leading-snug">Most B2B companies are leaving<br />millions on the table without AI</h2>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
         <div>
-          <h4 class="font-semibold text-sm text-gray-900 mb-2">Slow payment</h4>
-          <p class="text-xs text-gray-500 leading-relaxed">Your clients want more payment methods and ACH transfers take 3–5 days to land in your bank account or wallet.</p>
+          <h4 class="font-semibold text-sm text-gray-900 mb-2">Slow lead flow</h4>
+          <p class="text-xs text-gray-500 leading-relaxed">Manual prospecting is exhausting, inconsistent, and doesn't scale. Your team is doing work AI can do 24/7.</p>
         </div>
         <div>
-          <h4 class="font-semibold text-sm text-gray-900 mb-2">Monthly subscription</h4>
-          <p class="text-xs text-gray-500 leading-relaxed">You pay a monthly subscription that makes you pay even when you're not sending invoices. It makes no sense at all.</p>
+          <h4 class="font-semibold text-sm text-gray-900 mb-2">Leaky pipeline</h4>
+          <p class="text-xs text-gray-500 leading-relaxed">Deals fall through the cracks because follow-up is inconsistent. Automated deal-closing systems fix this.</p>
         </div>
         <div>
-          <h4 class="font-semibold text-sm text-gray-900 mb-2">Invoicing</h4>
-          <p class="text-xs text-gray-500 leading-relaxed">You need a simple invoice solution — not a full accounting software bloated with features you'll never use.</p>
+          <h4 class="font-semibold text-sm text-gray-900 mb-2">Operational drag</h4>
+          <p class="text-xs text-gray-500 leading-relaxed">Your team spends hours on tasks that should take minutes. AI workflows give that time back — permanently.</p>
         </div>
       </div>
 
-      <!-- 3 colored feature cards -->
       <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
         <div class="rounded-2xl p-8 flex flex-col items-center justify-center min-h-[180px] text-center" style="background: #daeeff;">
-          <div class="text-3xl mb-3">⚡</div>
-          <p class="text-sm font-semibold text-[#0098f2]">Same day payment<br />via bank transfer</p>
+          <div class="text-3xl mb-3">🚀</div>
+          <p class="text-sm font-semibold text-[#0066b0]">10x more leads<br />with AI prospecting</p>
         </div>
         <div class="rounded-2xl p-8 flex flex-col items-center justify-center min-h-[180px] text-center" style="background: #fce4fb;">
           <div class="text-3xl mb-3">💸</div>
-          <p class="text-sm font-semibold text-[#c200a0]">No subscription.<br />Pay per invoice only.</p>
+          <p class="text-sm font-semibold text-[#880070]">Close more deals<br />with zero extra hires</p>
         </div>
         <div class="rounded-2xl p-8 flex flex-col items-center justify-center min-h-[180px] text-center" style="background: #ebe8ff;">
-          <div class="text-3xl mb-3">📄</div>
-          <p class="text-sm font-semibold text-[#6c56fc]">Simple, beautiful<br />invoice in minutes</p>
+          <div class="text-3xl mb-3">⚙️</div>
+          <p class="text-sm font-semibold text-[#4a36cc]">Scale operations<br />without scaling headcount</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ===== SAME DAY PAYMENTS ===== -->
+  <!-- ===== CASE STUDIES ===== -->
   <section class="bg-[#f7fafc] py-16 px-4">
     <div class="max-w-4xl mx-auto">
-      <h2 class="text-2xl md:text-[30px] font-bold text-[#0a0a0a] mb-2 leading-snug">Same day payments.<br />No subscription.</h2>
-      <p class="text-sm text-gray-400 mb-10 max-w-sm leading-relaxed">Familiarize invoicing. Get paid directly to your existing bank account or wallet.</p>
+      <h2 class="text-2xl md:text-3xl font-bold text-[#0a0a0a] mb-2 leading-snug max-w-sm">Real businesses. Real results. Real revenue.</h2>
+
+      <!-- Case study 1 -->
+      <div class="mt-14 mb-16">
+        <div class="grid md:grid-cols-2 gap-8 mb-5 items-start">
+          <div>
+            <span class="text-[10px] font-semibold text-[#0098f2] uppercase tracking-widest">Case Study</span>
+            <h3 class="text-xl font-bold text-[#0a0a0a] mt-2 mb-3 leading-snug">1SecondCopy: $90K/month with just 2 operators</h3>
+          </div>
+          <div>
+            <p class="text-sm text-gray-500 leading-relaxed mb-2">We built an AI-powered content system that allowed 1SecondCopy to scale to $90K/month in recurring revenue with a lean team of just 2 operators — no extra hires needed.</p>
+            <p class="text-xs text-gray-400 leading-relaxed">Fully automated delivery pipeline, AI-assisted QA, and intelligent client management from intake to invoice.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden w-full" style="box-shadow: 0 8px 40px rgba(0,0,0,0.10);">
+          <img src="https://placehold.co/1200x440/0a0a0a/333333?text=" alt="1SecondCopy dashboard" class="w-full object-cover" style="height: 300px;" />
+        </div>
+        <div class="flex items-start gap-2 mt-5">
+          <span class="text-[#f5a623] text-xs tracking-wider">★★★★★</span>
+          <p class="text-xs text-gray-500">"LeftClick built us a system that does the work of a 10-person team. We went from stressed to scaling in 60 days."</p>
+        </div>
+      </div>
+
+      <!-- Case study 2 -->
+      <div class="mb-16">
+        <div class="grid md:grid-cols-2 gap-8 mb-5 items-start">
+          <div>
+            <span class="text-[10px] font-semibold text-[#6c56fc] uppercase tracking-widest">Case Study</span>
+            <h3 class="text-xl font-bold text-[#0a0a0a] mt-2 mb-3 leading-snug">Dental Media Corp: From regional PPC shop to $2M/year</h3>
+          </div>
+          <div>
+            <p class="text-sm text-gray-500 leading-relaxed mb-2">A regional pay-per-click agency became a $2M/year digital powerhouse using our AI growth systems — without a single new sales hire.</p>
+            <p class="text-xs text-gray-400 leading-relaxed">AI-driven client acquisition, automated reporting, and intelligent campaign optimization running continuously.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden w-full" style="box-shadow: 0 8px 40px rgba(0,0,0,0.10);">
+          <img src="https://placehold.co/1200x440/1a1a2e/2a2a5e?text=" alt="Dental Media Corp growth" class="w-full object-cover" style="height: 300px;" />
+        </div>
+        <div class="flex items-start gap-2 mt-5">
+          <span class="text-[#f5a623] text-xs tracking-wider">★★★★★</span>
+          <p class="text-xs text-gray-500">"We doubled revenue in 8 months. The AI system they built knows our clients better than we did."</p>
+        </div>
+      </div>
+
+      <!-- Case study 3 -->
+      <div class="mb-8">
+        <div class="grid md:grid-cols-2 gap-8 mb-5 items-start">
+          <div>
+            <span class="text-[10px] font-semibold text-[#c200a0] uppercase tracking-widest">Case Study</span>
+            <h3 class="text-xl font-bold text-[#0a0a0a] mt-2 mb-3 leading-snug">XWECAN: Featured in Forbes, WSJ, Fortune &amp; BBC</h3>
+          </div>
+          <div>
+            <p class="text-sm text-gray-500 leading-relaxed mb-2">We helped XWECAN build the AI infrastructure and media presence that earned coverage in some of the world's most prestigious publications.</p>
+            <p class="text-xs text-gray-400 leading-relaxed">PR automation, thought leadership content systems, and strategic media outreach at scale.</p>
+          </div>
+        </div>
+        <div class="rounded-2xl overflow-hidden w-full" style="box-shadow: 0 8px 40px rgba(0,0,0,0.10);">
+          <img src="https://placehold.co/1200x440/f5f0e8/d0c4a0?text=" alt="XWECAN press features" class="w-full object-cover" style="height: 300px;" />
+        </div>
+        <div class="flex items-start gap-2 mt-5">
+          <span class="text-[#f5a623] text-xs tracking-wider">★★★★★</span>
+          <p class="text-xs text-gray-500">"We went from unknown to featured in Forbes and BBC within 6 months. LeftClick's systems made it happen."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ROW ===== -->
+  <section class="bg-[#f7fafc] py-16 px-4">
+    <div class="max-w-4xl mx-auto">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 card-shadow text-center">
+          <div class="text-3xl font-extrabold text-[#0a0a0a] mb-1">$10M+</div>
+          <div class="text-xs text-gray-400 leading-relaxed">Revenue generated<br />for clients</div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 card-shadow text-center">
+          <div class="text-3xl font-extrabold text-[#0098f2] mb-1">400K</div>
+          <div class="text-xs text-gray-400 leading-relaxed">YouTube subscribers<br />@nicksaraev</div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 card-shadow text-center">
+          <div class="text-3xl font-extrabold text-[#6c56fc] mb-1">20M+</div>
+          <div class="text-xs text-gray-400 leading-relaxed">Total platform<br />views worldwide</div>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-gray-100 card-shadow text-center">
+          <div class="text-3xl font-extrabold text-[#c200a0] mb-1">7 yrs</div>
+          <div class="text-xs text-gray-400 leading-relaxed">In production<br />AI systems</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="bg-[#f7fafc] py-16 px-4">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <div class="text-[11px] text-gray-400 uppercase tracking-widest mb-2">How it works</div>
+        <h2 class="text-3xl font-bold text-[#0a0a0a]">From call to live system<br />in weeks, not months</h2>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="bg-white rounded-2xl p-5 border border-gray-100 card-shadow text-center">
+          <div class="w-8 h-8 rounded-full bg-[#daeeff] text-[#0098f2] text-sm font-bold flex items-center justify-center mx-auto mb-3">1</div>
+          <h3 class="font-semibold text-sm text-gray-900 mb-2">Funnel Map Audit</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">Free 30-minute session to map your biggest growth levers.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-gray-100 card-shadow text-center">
+          <div class="w-8 h-8 rounded-full bg-[#ebe8ff] text-[#6c56fc] text-sm font-bold flex items-center justify-center mx-auto mb-3">2</div>
+          <h3 class="font-semibold text-sm text-gray-900 mb-2">Proposal</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">Clear scope, timeline, and fixed pricing — no surprises, ever.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-gray-100 card-shadow text-center">
+          <div class="w-8 h-8 rounded-full bg-[#fce4fb] text-[#c200a0] text-sm font-bold flex items-center justify-center mx-auto mb-3">3</div>
+          <h3 class="font-semibold text-sm text-gray-900 mb-2">Build &amp; Deploy</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">We build, test, and deploy with weekly progress updates.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 border border-gray-100 card-shadow text-center">
+          <div class="w-8 h-8 rounded-full bg-[#e8f7d8] text-[#3a7000] text-sm font-bold flex items-center justify-center mx-auto mb-3">4</div>
+          <h3 class="font-semibold text-sm text-gray-900 mb-2">Ongoing Retainer</h3>
+          <p class="text-xs text-gray-400 leading-relaxed">Optional management to keep systems optimized and scaling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEAM ===== -->
+  <section class="bg-[#f7fafc] py-16 px-4">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-10">
+        <div class="text-[11px] text-gray-400 uppercase tracking-widest mb-2">The team</div>
+        <h2 class="text-3xl font-bold text-[#0a0a0a]">Built by builders who've<br />done it themselves</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <!-- Nick -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 card-shadow-md">
+          <img src="https://placehold.co/400x260/0a0a0a/333333?text=Nick+Saraev" alt="Nick Saraev" class="w-full object-cover" style="height: 200px;" />
+          <div class="p-5">
+            <h3 class="font-bold text-sm text-gray-900 mb-0.5">Nick Saraev</h3>
+            <p class="text-[10px] text-[#0098f2] font-semibold mb-3 uppercase tracking-wide">CEO &amp; Founder</p>
+            <p class="text-xs text-gray-400 leading-relaxed">400K YouTube subscribers. Founder of Maker School — the #1 AI community on Skool. Generated $10M+ in client revenue across 20+ industries. Builds in public since 2024.</p>
+            <div class="flex gap-2 mt-4 flex-wrap">
+              <span class="text-[9px] bg-[#daeeff] text-[#0066b0] px-2 py-1 rounded-full font-medium">YouTube @nicksaraev</span>
+              <span class="text-[9px] bg-[#ebe8ff] text-[#4a36cc] px-2 py-1 rounded-full font-medium">Maker School</span>
+            </div>
+          </div>
+        </div>
+        <!-- Cody -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 card-shadow-md">
+          <img src="https://placehold.co/400x260/1a1a2e/333355?text=Cody+McLean" alt="Cody McLean" class="w-full object-cover" style="height: 200px;" />
+          <div class="p-5">
+            <h3 class="font-bold text-sm text-gray-900 mb-0.5">Cody McLean</h3>
+            <p class="text-[10px] text-[#6c56fc] font-semibold mb-3 uppercase tracking-wide">Head of AI Solutions</p>
+            <p class="text-xs text-gray-400 leading-relaxed">Previously led Hill&Foster for 8 years. Designed software for 200+ clients including California Government and Lululemon. Work used daily by millions of people.</p>
+            <div class="flex gap-2 mt-4 flex-wrap">
+              <span class="text-[9px] bg-[#ebe8ff] text-[#4a36cc] px-2 py-1 rounded-full font-medium">AI Systems</span>
+              <span class="text-[9px] bg-[#e8f7d8] text-[#3a7000] px-2 py-1 rounded-full font-medium">Enterprise</span>
+            </div>
+          </div>
+        </div>
+        <!-- George -->
+        <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 card-shadow-md">
+          <img src="https://placehold.co/400x260/0f2020/1a3a3a?text=George+Dinu" alt="George Dinu" class="w-full object-cover" style="height: 200px;" />
+          <div class="p-5">
+            <h3 class="font-bold text-sm text-gray-900 mb-0.5">George Dinu</h3>
+            <p class="text-[10px] text-[#c200a0] font-semibold mb-3 uppercase tracking-wide">Head of Delivery</p>
+            <p class="text-xs text-gray-400 leading-relaxed">Owns end-to-end technical execution. Expert in cloud architecture, data engineering, AI infrastructure, and systems integration at scale.</p>
+            <div class="flex gap-2 mt-4 flex-wrap">
+              <span class="text-[9px] bg-[#fce4fb] text-[#880070] px-2 py-1 rounded-full font-medium">Cloud Architecture</span>
+              <span class="text-[9px] bg-[#daeeff] text-[#0066b0] px-2 py-1 rounded-full font-medium">AI Infra</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAKER SCHOOL / YOUTUBE ===== -->
+  <section class="bg-[#f7fafc] py-16 px-4">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-2xl md:text-[30px] font-bold text-[#0a0a0a] mb-2 leading-snug">1.5M+ views on Claude Code.<br />Free courses. Real results.</h2>
+      <p class="text-sm text-gray-400 mb-10 max-w-lg leading-relaxed">Nick's YouTube content has helped over a million people learn AI. Maker School is the #1 AI community on Skool with $250K/month in revenue and 10,000+ graduates.</p>
 
       <div class="grid grid-cols-2 md:grid-cols-3 gap-x-6 gap-y-8 mb-10">
         <div>
           <div class="flex items-center gap-2.5 mb-2">
             <div class="w-8 h-8 rounded-full bg-[#daeeff] flex items-center justify-center flex-shrink-0">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="11" fill="#0098f2">%</text></svg>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="12" fill="#0098f2">▶</text></svg>
             </div>
-            <span class="text-xs font-semibold text-gray-900 leading-tight">The industry lowest<br />transaction fees</span>
+            <span class="text-xs font-semibold text-gray-900 leading-tight">1.5M+ views on<br />Claude Code course</span>
           </div>
-          <p class="text-xs text-gray-400 leading-relaxed">Accept card, bank transfer, crypto, and more at the lowest rates in the industry.</p>
-        </div>
-        <div>
-          <div class="flex items-center gap-2.5 mb-2">
-            <div class="w-8 h-8 rounded-full bg-[#fce4fb] flex items-center justify-center flex-shrink-0">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="11" fill="#c200a0">↑</text></svg>
-            </div>
-            <span class="text-xs font-semibold text-gray-900 leading-tight">Payments via early bank<br />transfer or wallet</span>
-          </div>
-          <p class="text-xs text-gray-400 leading-relaxed">Funds land in your bank account the same day — not in 3–5 business days like ACH.</p>
+          <p class="text-xs text-gray-400 leading-relaxed">The most-watched Claude Code tutorial on YouTube. Completely free for everyone.</p>
         </div>
         <div>
           <div class="flex items-center gap-2.5 mb-2">
             <div class="w-8 h-8 rounded-full bg-[#ebe8ff] flex items-center justify-center flex-shrink-0">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="11" fill="#6c56fc">$</text></svg>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="11" fill="#6c56fc">🎓</text></svg>
             </div>
-            <span class="text-xs font-semibold text-gray-900 leading-tight">Same day payment in<br />your favorite currency</span>
+            <span class="text-xs font-semibold text-gray-900 leading-tight">Maker School:<br />10,000+ graduates</span>
           </div>
-          <p class="text-xs text-gray-400 leading-relaxed">Get paid in USD, EUR, GBP, USDC — always at the mid-market exchange rate.</p>
+          <p class="text-xs text-gray-400 leading-relaxed">#1 AI community on Skool. Members generate $250K/month collectively.</p>
+        </div>
+        <div>
+          <div class="flex items-center gap-2.5 mb-2">
+            <div class="w-8 h-8 rounded-full bg-[#fce4fb] flex items-center justify-center flex-shrink-0">
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="11" fill="#c200a0">🏢</text></svg>
+            </div>
+            <span class="text-xs font-semibold text-gray-900 leading-tight">Enterprise workshops<br />available on request</span>
+          </div>
+          <p class="text-xs text-gray-400 leading-relaxed">Custom AI workshops for midmarket and enterprise organizations of any size.</p>
         </div>
         <div>
           <div class="flex items-center gap-2.5 mb-2">
             <div class="w-8 h-8 rounded-full bg-[#e8f7d8] flex items-center justify-center flex-shrink-0">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="10" fill="#5d9c06">🏦</text></svg>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="11" fill="#3a7000">📺</text></svg>
             </div>
-            <span class="text-xs font-semibold text-gray-900 leading-tight">Direct payment to your<br />bank account or wallet</span>
+            <span class="text-xs font-semibold text-gray-900 leading-tight">20M+ total platform<br />views worldwide</span>
           </div>
-          <p class="text-xs text-gray-400 leading-relaxed">No need to open a new account — receive directly to your existing bank or wallet.</p>
+          <p class="text-xs text-gray-400 leading-relaxed">Nick's content spans YouTube, X, Instagram, and LinkedIn with 1M+ total followers.</p>
         </div>
         <div>
           <div class="flex items-center gap-2.5 mb-2">
             <div class="w-8 h-8 rounded-full bg-[#daeeff] flex items-center justify-center flex-shrink-0">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="13" fill="#0098f2">∞</text></svg>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="11" fill="#0098f2">∞</text></svg>
             </div>
-            <span class="text-xs font-semibold text-gray-900 leading-tight">Unlimited invoices with<br />no subscription fees</span>
+            <span class="text-xs font-semibold text-gray-900 leading-tight">Builds in public<br />since 2024</span>
           </div>
-          <p class="text-xs text-gray-400 leading-relaxed">Send as many invoices as you need. You only pay a small fee when you get paid.</p>
+          <p class="text-xs text-gray-400 leading-relaxed">Nick documents everything — systems, results, failures — so you can learn from real experience.</p>
         </div>
         <div>
           <div class="flex items-center gap-2.5 mb-2">
             <div class="w-8 h-8 rounded-full bg-[#e8f7d8] flex items-center justify-center flex-shrink-0">
-              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="10" fill="#5d9c06">⇄</text></svg>
+              <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><text y="11" font-size="10" fill="#3a7000">🎯</text></svg>
             </div>
-            <span class="text-xs font-semibold text-gray-900 leading-tight">Invoice sync with Xero<br />and QuickBooks</span>
+            <span class="text-xs font-semibold text-gray-900 leading-tight">Free tutorials on<br />YouTube, always</span>
           </div>
-          <p class="text-xs text-gray-400 leading-relaxed">Every invoice and payment automatically syncs to your accounting software.</p>
+          <p class="text-xs text-gray-400 leading-relaxed">Tutorials, courses, and walkthroughs are always free. No paywalls on core content.</p>
         </div>
       </div>
 
       <button class="bg-[#0a0a0a] text-white text-sm font-semibold px-6 py-3 rounded-full hover:bg-gray-800 transition">
-        Create an invoice
+        Watch free courses
       </button>
     </div>
   </section>
 
-  <!-- ===== DETAILED FEATURES WITH PHOTOS ===== -->
-  <section class="bg-[#f7fafc] py-16 px-4">
-    <div class="max-w-4xl mx-auto">
-      <h2 class="text-2xl md:text-3xl font-bold text-[#0a0a0a] mb-2 leading-snug max-w-sm">We designed a faster invoice experience with lower fees</h2>
-
-      <!-- Feature 1: Invoice design -->
-      <div class="mt-14 mb-16">
-        <div class="grid md:grid-cols-2 gap-8 mb-5 items-start">
-          <div>
-            <h3 class="text-xl font-bold text-[#0a0a0a] mb-3 leading-snug">Create a beautiful invoice without hiring a professional designer</h3>
-          </div>
-          <div>
-            <p class="text-sm text-gray-500 leading-relaxed mb-2">Your clients deserve a great payment experience. A beautiful, branded invoice with all the details they need. Acctual helps you create it in minutes, not hours. They can also pay from the same link and download the PDF.</p>
-            <p class="text-xs text-gray-400 leading-relaxed">Include your logo, brand colors, and personalized line items.</p>
-          </div>
-        </div>
-        <div class="rounded-2xl overflow-hidden w-full" style="box-shadow: 0 8px 40px rgba(0,0,0,0.10);">
-          <img src="https://placehold.co/1200x500/c4a882/9a7a52?text=" alt="Invoice on desk" class="w-full object-cover" style="height: 340px;" />
-        </div>
-        <div class="flex items-start gap-2 mt-5">
-          <span class="text-[#f5a623] text-xs tracking-wider">★★★★★</span>
-          <p class="text-xs text-gray-500">"I used to design each invoice in Figma. Now I can place a <strong class="text-gray-700">single invoice in Acctual</strong> in seconds. I'll never go back."</p>
-        </div>
-      </div>
-
-      <!-- Feature 2: Payment link -->
-      <div class="mb-16">
-        <div class="grid md:grid-cols-2 gap-8 mb-5 items-start">
-          <div>
-            <h3 class="text-xl font-bold text-[#0a0a0a] mb-3 leading-snug">Send one payment link that offers every method and lowers your fees</h3>
-          </div>
-          <div>
-            <p class="text-sm text-gray-500 leading-relaxed mb-2">You don't need to juggle payment platforms. This invoice sends a single link that your client can pay with card, bank transfer, ACH/SEPA/Pix, or stablecoins (USDC/USDT).</p>
-            <p class="text-xs text-gray-400 leading-relaxed">Paying with a bank transfer is 7x cheaper than a credit card — and it settles the same day.</p>
-          </div>
-        </div>
-        <div class="rounded-2xl overflow-hidden w-full" style="box-shadow: 0 8px 40px rgba(0,0,0,0.10);">
-          <img src="https://placehold.co/1200x500/b8a088/887060?text=" alt="Payment link on laptop" class="w-full object-cover" style="height: 340px;" />
-        </div>
-        <div class="flex items-start gap-2 mt-5">
-          <span class="text-[#f5a623] text-xs tracking-wider">★★★★★</span>
-          <p class="text-xs text-gray-500">"Our workflow is faster and more accurate thanks to Acctual. We no longer need to switch between tools to send and receive invoices."</p>
-        </div>
-      </div>
-
-      <!-- Feature 3: Same day payouts -->
-      <div class="mb-16">
-        <div class="grid md:grid-cols-2 gap-8 mb-5 items-start">
-          <div>
-            <h3 class="text-xl font-bold text-[#0a0a0a] mb-3 leading-snug">Get same-day payouts, sent directly to your bank account</h3>
-          </div>
-          <div>
-            <p class="text-sm text-gray-500 leading-relaxed mb-2">Get real-time banks and accounting platform tools to manage your finances. We support all modern payment types and invoices sync directly to your bank or wallet.</p>
-            <p class="text-xs text-gray-400 leading-relaxed">Acctual supports 14,000+ financial institutions globally.</p>
-          </div>
-        </div>
-        <div class="rounded-2xl overflow-hidden w-full" style="box-shadow: 0 8px 40px rgba(0,0,0,0.10);">
-          <img src="https://placehold.co/1200x500/1a1a1a/404040?text=9%3A41" alt="Phone showing bank app" class="w-full object-cover" style="height: 340px;" />
-        </div>
-        <div class="flex items-start gap-2 mt-5">
-          <span class="text-[#f5a623] text-xs tracking-wider">★★★★★</span>
-          <p class="text-xs text-gray-500">"I got my money within seven minutes via USDC. Zero hassle. It felt so good."</p>
-        </div>
-      </div>
-
-      <!-- Feature 4: Chase payments -->
-      <div class="mb-8">
-        <div class="grid md:grid-cols-2 gap-8 mb-5 items-start">
-          <div>
-            <h3 class="text-xl font-bold text-[#0a0a0a] mb-3 leading-snug">Chase your payments with automatic nudges, not awkward emails</h3>
-          </div>
-          <div>
-            <p class="text-sm text-gray-500 leading-relaxed mb-2">Acctual will automatically remind your client on a becoming schedule, and send gentle reminders if they're late.</p>
-            <p class="text-xs text-gray-400 leading-relaxed">We make it easy to follow up without the awkwardness. Clients are notified on a friendly schedule you set.</p>
-          </div>
-        </div>
-        <div class="rounded-2xl overflow-hidden w-full" style="box-shadow: 0 8px 40px rgba(0,0,0,0.10);">
-          <img src="https://placehold.co/1200x500/0f0f0f/383838?text=" alt="Invoice tracking dashboard" class="w-full object-cover" style="height: 340px;" />
-        </div>
-        <div class="flex items-start gap-2 mt-5">
-          <span class="text-[#f5a623] text-xs tracking-wider">★★★★★</span>
-          <p class="text-xs text-gray-500">"Acctual has chased some payments with clients that were past their deadline — and I still got paid!"</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== QUICKBOOKS / XERO CTA ===== -->
+  <!-- ===== FINAL CTA ===== -->
   <section class="bg-[#f7fafc] py-20 px-4 border-t border-gray-100">
     <div class="max-w-2xl mx-auto text-center">
-      <div class="text-xs text-[#0098f2] uppercase tracking-widest mb-5 font-semibold">Integrations</div>
+      <div class="text-xs text-[#0098f2] uppercase tracking-widest mb-5 font-semibold">Let's build something</div>
       <h2 class="text-3xl md:text-[36px] font-bold text-[#0a0a0a] leading-tight mb-4">
-        Automatically sync and reconcile each<br />transaction with QuickBooks and Xero
+        Ready to install AI growth<br />into your business?
       </h2>
-      <p class="text-sm text-gray-500 mb-8 max-w-md mx-auto leading-relaxed">
-        Every invoice and payment automatically flows into your accounting software — no manual data entry, no mistakes.
+      <p class="text-sm text-gray-500 mb-3 max-w-md mx-auto leading-relaxed">
+        Engagements start at $5K. Projects typically range $10K–$50K. Fixed pricing, no hourly billing.
       </p>
+      <p class="text-xs text-gray-400 mb-8">Start with a free 30-minute funnel map audit. No commitment required.</p>
       <div class="flex items-center justify-center gap-4">
         <button class="bg-[#0a0a0a] text-white text-sm font-semibold px-6 py-3 rounded-full hover:bg-gray-800 transition">
-          Get started free
+          Book a free call
         </button>
-        <a href="#" class="text-sm text-gray-500 hover:text-gray-800 transition">See how it works →</a>
+        <a href="#" class="text-sm text-gray-500 hover:text-gray-800 transition">View case studies →</a>
       </div>
     </div>
   </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-[#f7fafc] border-t border-gray-100 py-10 px-4">
+    <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="font-extrabold text-base text-[#0a0a0a] tracking-tight">LeftClick<span class="text-[#0098f2]">.</span>ai</div>
+      <div class="flex items-center gap-6 text-xs text-gray-400">
+        <a href="#" class="hover:text-gray-700 transition">Services</a>
+        <a href="#" class="hover:text-gray-700 transition">Case Studies</a>
+        <a href="#" class="hover:text-gray-700 transition">Maker School</a>
+        <a href="#" class="hover:text-gray-700 transition">Privacy Policy</a>
+        <a href="#" class="hover:text-gray-700 transition">Terms of Service</a>
+      </div>
+      <div class="text-xs text-gray-400">© 2026 LeftClick Inc.</div>
+    </div>
+  </footer>
 
 </body>
 </html>
